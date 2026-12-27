@@ -1,0 +1,31 @@
+const percent = { en: (n) => `${n}%`, tr: (n) => `%${n}` };
+export const TEXT = {
+  en: {
+    tagline: "Two teams, as even as it gets", start: "Type who is here. Commas or new lines between names work too.", add: "Add", names: "Names",
+    red: "Red", blue: "Blue", even: "As even as it gets", favourite: (side, n) => `${side} would win ${percent.en(n)} of the time`,
+    make: "Make teams", need: "Two people are needed to make teams.", mix: "Mix again", share: "Share teams", copied: "Copied", resting: "Resting this game",
+    who: "Who won?", results: { left2: "Red, clearly", left: "Red, barely", draw: "Draw", right: "Blue, barely", right2: "Blue, clearly" }, unknown: "Nobody kept score",
+    swap: (name) => `Now tap who should swap with ${name}`, stop: "Never mind", across: "Move over here",
+    people: "People", games: "Games", noPeople: "Your group appears here.", noGames: "Games appear here once you say who won.", here: (name) => `${name} is here`,
+    record: (played, rested) => `${played} played, ${rested} rested`, strength: "How good?", levels: ["New to it", "Below average", "Average", "Good", "Very good"],
+    perSide: "People on a side", most: "As many as fit", extra: "Nobody rests, one side may have one more", apart: "Never on the same side as", nobody: "Nobody",
+    name: "Name", remove: "Remove", done: "Done", cancel: "Cancel", edit: (name) => `Change ${name}`, removeGame: "Remove this game", versus: "against",
+    link: "Link for another phone", linkCopied: "Link copied. It holds the whole group.", incoming: (n) => `Open this group of ${n}?`, replaces: "It takes the place of the group on this device.", open: "Open it",
+    badLink: "This link is damaged.", undo: "Undo", removed: (name) => `${name} was removed`, noted: "Noted. Here are the next teams.", twice: (name) => `${name} is already here`,
+    language: "Türkçe", source: "Source code", dismiss: "Dismiss",
+  },
+  tr: {
+    tagline: "Olabildiğince denk iki takım", start: "Kimler var, yaz. İsimleri virgülle ya da alt alta da yazabilirsin.", add: "Ekle", names: "İsimler",
+    red: "Kırmızı", blue: "Mavi", even: "Bundan denk olmaz", favourite: (side, n) => `${side} ${percent.tr(n)} ihtimalle kazanır`,
+    make: "Takımları kur", need: "Takım kurmak için iki kişi gerekir.", mix: "Tekrar karıştır", share: "Takımları paylaş", copied: "Kopyalandı", resting: "Bu maç dinlenen",
+    who: "Kim kazandı?", results: { left2: "Kırmızı, farklı", left: "Kırmızı, az farkla", draw: "Berabere", right: "Mavi, az farkla", right2: "Mavi, farklı" }, unknown: "Skoru tutmadık",
+    swap: (name) => `${name} kiminle yer değiştirsin? Ona dokun`, stop: "Vazgeç", across: "Buraya geçir",
+    people: "Kişiler", games: "Maçlar", noPeople: "Grubun burada görünür.", noGames: "Kimin kazandığını söyleyince maçlar burada görünür.", here: (name) => `${name} burada`,
+    record: (played, rested) => `${played} oynadı, ${rested} dinlendi`, strength: "Ne kadar iyi?", levels: ["Yeni başladı", "Ortanın altı", "Orta", "İyi", "Çok iyi"],
+    perSide: "Bir takımda kaç kişi", most: "Sığdığı kadar", extra: "Kimse dinlenmesin, bir takım bir kişi fazla olabilir", apart: "Aynı takıma düşmesin", nobody: "Kimse",
+    name: "Ad", remove: "Çıkar", done: "Tamam", cancel: "Vazgeç", edit: (name) => `Düzenle: ${name}`, removeGame: "Bu maçı sil", versus: "karşı",
+    link: "Başka telefon için bağlantı", linkCopied: "Bağlantı kopyalandı. Bütün grup içinde.", incoming: (n) => `${n} kişilik bu grup açılsın mı?`, replaces: "Bu cihazdaki grubun yerine geçer.", open: "Aç",
+    badLink: "Bu bağlantı bozuk.", undo: "Geri al", removed: (name) => `${name} çıkarıldı`, noted: "Yazdım. Yeni takımlar hazır.", twice: (name) => `${name} zaten burada`,
+    language: "English", source: "Kaynak kod", dismiss: "Kapat",
+  },
+};
